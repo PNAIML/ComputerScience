@@ -1,0 +1,1269 @@
+Here is a **carefully selected set of 100 MCQs with answers** on **Latest Trends of Computer Science and its Applications**. These are especially useful for **competitive exams, university tests, and interviews.**
+
+I’ve covered:
+✅ Artificial Intelligence
+✅ Machine Learning & Deep Learning
+✅ Data Science & Big Data
+✅ IoT
+✅ Cloud & Edge Computing
+✅ Blockchain & Web 3.0
+✅ Cybersecurity
+✅ Quantum Computing
+✅ AR/VR & Metaverse
+✅ Robotics & Automation
+
+---
+
+## 📘 100 MCQs on Latest Trends in Computer Science
+
+### **Artificial Intelligence (1–15)**
+
+**1.** AI is mainly concerned with:
+A) Natural intelligence
+B) Human intelligence
+C) Machine intelligence ✅
+D) Animal intelligence
+
+**2.** Which is an example of weak AI?
+A) Self-driving car ✅
+B) Human brain
+C) Conscious robot
+D) Alien robot
+
+**3.** The father of AI is:
+A) Charles Babbage
+B) Alan Turing
+C) John McCarthy ✅
+D) Marvin Minsky
+
+**4.** Which language is primarily used for AI programming?
+A) Java
+B) Prolog ✅
+C) C
+D) COBOL
+
+**5.** Expert systems are part of:
+A) ML
+B) AI ✅
+C) Cloud computing
+D) IoT
+
+**6.** NLP stands for:
+A) Natural Learning Processing
+B) Neural Language Programming
+C) Natural Language Processing ✅
+D) New Learning Process
+
+**7.** Which algorithm is used for reasoning in AI?
+A) A* ✅
+B) TCP/IP
+C) Bubble sort
+D) RSA
+
+**8.** Turing Test is a test of:
+A) Speed
+B) Intelligence ✅
+C) Memory
+D) Strength
+
+**9.** A chatbot is an application of:
+A) ML
+B) AI ✅
+C) IoT
+D) Robotics
+
+**10.** Which of the following is NOT AI?
+A) Face recognition
+B) Voice assistant
+C) Calculator ✅
+D) Self-driving car
+
+**11.** NLP is used for:
+A) Image editing
+B) Language translation ✅
+C) Data storage
+D) Video streaming
+
+**12.** AI in healthcare is used for:
+A) Diagnosis ✅
+B) Music production
+C) Painting
+D) Cooking
+
+**13.** Which one is a virtual assistant?
+A) Alexa ✅
+B) Firefox
+C) Photoshop
+D) Oracle
+
+**14.** AI robots can be used in:
+A) Manufacturing ✅
+B) Playing CDs
+C) Printing
+D) Typewriting
+
+**15.** AI that can perform any intellectual task like a human is:
+A) Narrow AI
+B) General AI ✅
+C) Weak AI
+D) Limited AI
+
+---
+
+### **Machine Learning & Deep Learning (16–35)**
+
+**16.** ML is a subset of:
+A) AI ✅
+B) Data science
+C) Web
+D) Security
+
+**17.** Which learning uses labeled data?
+A) Unsupervised
+B) Reinforcement
+C) Supervised ✅
+D) Genetic
+
+**18.** Which is an unsupervised algorithm?
+A) KNN
+B) Decision Tree
+C) K-means ✅
+D) Logistic regression
+
+**19.** Neural network is inspired by:
+A) Human brain ✅
+B) Computer
+C) CPU
+D) Internet
+
+**20.** CNN is used for:
+A) Text data
+B) Images ✅
+C) Audio
+D) Video editing
+
+**21.** RNN is suitable for:
+A) Image data
+B) Sequence data ✅
+C) Tabular data
+D) None
+
+**22.** DL requires:
+A) Small data
+B) Large data & GPUs ✅
+C) No data
+D) Manual work
+
+**23.** Overfitting means:
+A) Under training
+B) Good training
+C) Model memorization ✅
+D) No training
+
+**24.** Which is ML library?
+A) TensorFlow ✅
+B) Oracle
+C) Linux
+D) Windows
+
+**25.** Feature extraction is part of:
+A) Data preprocessing ✅
+B) Data deletion
+C) Program compiling
+D) Storage
+
+**26.** Hyperparameters are:
+A) Model architecture ✅
+B) Output data
+C) Input data
+D) Errors
+
+**27.** Gradient Descent is used for:
+A) Optimization ✅
+B) Storage
+C) Cleaning
+D) Visualization
+
+**28.** Regression is used to:
+A) Classify
+B) Predict values ✅
+C) Cluster
+D) Reduce data
+
+**29.** Accuracy measures:
+A) Speed
+B) Correct prediction ✅
+C) Size
+D) Memory
+
+**30.** Deep learning uses:
+A) Shallow networks
+B) Multiple layers ✅
+C) No layers
+D) One layer
+
+**31.** Which network is used in ChatGPT?
+A) CNN
+B) RNN
+C) Transformer ✅
+D) SVM
+
+**32.** Which architecture is used for image generation?
+A) GAN ✅
+B) CNN
+C) SVM
+D) RNN
+
+**33.** Reinforcement learning is based on:
+A) Labels
+B) Rewards ✅
+C) Storage
+D) Errors
+
+**34.** Bias in ML is:
+A) Error in prediction ✅
+B) Data collection
+C) Storage issue
+D) Learning rate
+
+**35.** ML model improves as:
+A) Data decreases
+B) Data increases ✅
+C) Time decreases
+D) Output increases
+
+---
+
+### **Data Science & Big Data (36–50)**
+
+**36.** Big Data has how many Vs?
+A) 2
+B) 3
+C) 5 ✅
+D) 10
+
+**37.** Hadoop is used for:
+A) Storage ✅
+B) Gaming
+C) Design
+D) Browsing
+
+**38.** Spark is:
+A) Database
+B) Framework ✅
+C) OS
+D) Language
+
+**39.** Data cleaning removes:
+A) Errors ✅
+B) Logs
+C) Tables
+D) Programs
+
+**40.** Python is widely used in:
+A) Web browsing
+B) Data Science ✅
+C) Gaming
+D) Animation
+
+**41.** EDA stands for:
+A) Electronic Data Application
+B) Exploratory Data Analysis ✅
+C) Extreme Data Analysis
+D) Extended Data Access
+
+**42.** SQL is used to:
+A) Print
+B) Query data ✅
+C) Play videos
+D) Compile
+
+**43.** Which is a visualization library?
+A) NumPy
+B) Pandas
+C) Matplotlib ✅
+D) Flask
+
+**44.** Data mining finds:
+A) Hardware
+B) Patterns ✅
+C) Memory
+D) Errors
+
+**45.** ETL stands for:
+A) Extract, Transform, Load ✅
+B) Edit, Type, Load
+C) Enter, Transfer, Learn
+D) Execute, Test, Launch
+
+**46.** NoSQL database stores:
+A) Only tables
+B) Unstructured data ✅
+C) Audio only
+D) Numbers only
+
+**47.** Which is a NoSQL DB?
+A) MySQL
+B) MongoDB ✅
+C) Oracle
+D) SQL Server
+
+**48.** Data scientist uses:
+A) Programming & statistics ✅
+B) Typing
+C) Designing
+D) Driving
+
+**49.** Big data processing is:
+A) Complex ✅
+B) Easy
+C) Optional
+D) Manual
+
+**50.** CSV stands for:
+A) Comma Separated Values ✅
+B) Central System Value
+C) Control Storage Variable
+D) Code Save Version
+
+---
+
+### **IoT & Smart Systems (51–65)**
+
+**51.** IoT stands for:
+A) Internet of Things ✅
+B) Internet of Technology
+C) Integrated of Things
+D) Internal of Tech
+
+**52.** IoT mainly connects:
+A) People
+B) Devices ✅
+C) Files
+D) Software
+
+**53.** A smart thermostat is an example of:
+A) IoT ✅
+B) AI only
+C) Computer
+D) Website
+
+**54.** Sensors are used to:
+A) Detect data ✅
+B) Print
+C) Store
+D) Share
+
+**55.** IoT uses:
+A) HTTP only
+B) Multiple protocols ✅
+C) Only TCP
+D) No network
+
+**56.** Smart home is:
+A) Gaming
+B) IoT application ✅
+C) Database
+D) Network type
+
+**57.** Arduino is used in:
+A) Food
+B) IoT ✅
+C) Web
+D) Office
+
+**58.** IoT devices need:
+A) Internet ✅
+B) Printer
+C) Keyboard
+D) Screen
+
+**59.** Raspberry Pi is a:
+A) Dessert
+B) Microcomputer ✅
+C) Router
+D) Switch
+
+**60.** IoT is used in:
+A) Healthcare ✅
+B) Sports only
+C) Writing
+D) Painting
+
+**61.** Smart cities use IoT for:
+A) Traffic control ✅
+B) Cooking
+C) Games
+D) Printing
+
+**62.** IoT data is mostly:
+A) Static
+B) Real-time ✅
+C) Old
+D) None
+
+**63.** Zigbee is a:
+A) Protocol ✅
+B) Software
+C) Virus
+D) File
+
+**64.** IoT security focuses on:
+A) Device protection ✅
+B) Printer
+C) Mouse
+D) Speaker
+
+**65.** Wearable devices use:
+A) IoT ✅
+B) Web
+C) OS
+D) Compiler
+
+---
+
+### **Cloud, Blockchain & Quantum (66–90)**
+
+**66.** Cloud computing provides:
+A) Online resources ✅
+B) Offline apps
+C) Hardware only
+D) Printer access
+
+**67.** AWS is a:
+A) Browser
+B) Cloud platform ✅
+C) OS
+D) Language
+
+**68.** SaaS stands for:
+A) Software as a Service ✅
+B) Storage and System
+C) Secure Access System
+D) Static as a Software
+
+**69.** Blockchain is a:
+A) Centralized system
+B) Distributed ledger ✅
+C) Virus
+D) App
+
+**70.** Bitcoin uses:
+A) Blockchain ✅
+B) AI
+C) ML
+D) Cloud only
+
+**71.** Smart contracts run on:
+A) SQL
+B) Blockchain ✅
+C) C++
+D) Linux
+
+**72.** dApp means:
+A) Digital application
+B) Decentralized application ✅
+C) Database app
+D) Document app
+
+**73.** Metaverse uses:
+A) AR/VR ✅
+B) Typing
+C) Printer
+D) Scanning
+
+**74.** Web 3.0 is based on:
+A) AI only
+B) Blockchain ✅
+C) Web 1.0
+D) FTP
+
+**75.** Edge computing is:
+A) Data near source ✅
+B) Far data
+C) Offline
+D) Storage
+
+**76.** Fog computing is between:
+A) Cloud & Edge ✅
+B) LAN & MAN
+C) WAN & PAN
+D) None
+
+**77.** Which is quantum unit?
+A) Bit
+B) Qubit ✅
+C) Byte
+D) Nibble
+
+**78.** Quantum computing is based on:
+A) Physics ✅
+B) Biology
+C) Chemistry
+D) Maths only
+
+**79.** Superposition is in:
+A) AI
+B) Quantum ✅
+C) Cloud
+D) IoT
+
+**80.** IaaS gives:
+A) Infrastructure ✅
+B) Software
+C) Platform
+D) File
+
+**81.** PaaS gives:
+A) Platform ✅
+B) Hardware
+C) UI
+D) Security
+
+**82.** Hybrid cloud is:
+A) Public only
+B) Private only
+C) Combination ✅
+D) None
+
+**83.** Mining is used in:
+A) AI
+B) Blockchain ✅
+C) IoT
+D) Web
+
+**84.** NFT is:
+A) Digital asset ✅
+B) Network tool
+C) Virus
+D) Language
+
+**85.** Ethereum is:
+A) OS
+B) Crypto network ✅
+C) Browser
+D) Language
+
+**86.** Which is NOT cloud type?
+A) Public
+B) Private
+C) Static ✅
+D) Hybrid
+
+**87.** Consensus algorithm ensures:
+A) Agreement ✅
+B) Error
+C) Virus
+D) Hardware
+
+**88.** DAO is:
+A) Decentralized Autonomous Organization ✅
+B) Digital App Office
+C) Data Access Option
+D) Dynamic AI Organization
+
+**89.** Quantum entanglement is:
+A) Normal concept
+B) Physics principle ✅
+C) Web term
+D) Storage
+
+**90.** Cryptocurrency is:
+A) Physical money
+B) Digital money ✅
+C) Paper only
+D) Plastic
+
+---
+
+### **Cybersecurity, Robotics & AR/VR (91–100)**
+
+**91.** Firewall is used for:
+A) Protection ✅
+B) Storage
+C) Display
+D) Output
+
+**92.** Malware is:
+A) Hardware
+B) Threat ✅
+C) OS
+D) Browser
+
+**93.** Ethical hacking is:
+A) Legal hacking ✅
+B) Illegal work
+C) Theft
+D) Damage
+
+**94.** Biometric security uses:
+A) Password
+B) Fingerprint ✅
+C) Username
+D) File
+
+**95.** Robot is controlled by:
+A) AI ✅
+B) Marker
+C) Ink
+D) Pen
+
+**96.** Automation uses:
+A) Robots ✅
+B) Humans only
+C) Printers
+D) Files
+
+**97.** AR means:
+A) Artificial Reality
+B) Augmented Reality ✅
+C) Audio Reality
+D) Applied Reality
+
+**98.** VR is used in:
+A) Education ✅
+B) Farming only
+C) Typing only
+D) Drawing only
+
+**99.** Digital twin is:
+A) Virtual copy ✅
+B) Physical tool
+C) Robot
+D) Game
+
+**100.** Cyber attack example:
+A) Phishing ✅
+B) Printing
+C) Saving
+D) Viewing
+
+---
+
+Excellent — if you want **depth-level mastery** in *Data Science, Data Mining, Machine Learning, Cyber Security, and Quantum Computing*, the MCQs must test **concept + application + logic + mathematical + architectural understanding**.
+
+Below is a **new set of 100 ADVANCED / DEEP-LEVEL MCQs with answers** (no repetition from earlier set). These are suitable for:
+
+✔️ M.Tech / PhD entrance
+✔️ GATE / NET level
+✔️ Research interviews
+✔️ AI/ML Engineer roles
+✔️ Cybersecurity Analyst
+✔️ Quantum Computing beginner–intermediate
+
+---
+
+# 🔷 PART – 1 : DATA SCIENCE & DATA MINING (Q1–Q25)
+
+**1. In high-dimensional data, the phenomenon that degrades ML performance is known as:**
+A) Dimensional scaling
+B) Curse of dimensionality ✅
+C) Overfitting
+D) Under sampling
+
+**2. Which technique reduces dimensionality while preserving variance?**
+A) K-means
+B) Apriori
+C) PCA ✅
+D) Bagging
+
+**3. What does Eigenvalue represent in PCA?**
+A) Direction of data
+B) Variance along component ✅
+C) Mean value
+D) Correlation
+
+**4. Which distance metric is used in hierarchical clustering?**
+A) Euclidean ✅
+B) Manhattan
+C) Cosine
+D) All of the above ✅
+
+**5. Association Rule Mining uses which measure?**
+A) Accuracy
+B) Support & Confidence ✅
+C) Variance
+D) Bias
+
+**6. Apriori algorithm is based on:**
+A) Dynamic programming
+B) Greedy selection
+C) Downward closure property ✅
+D) Neural computation
+
+**7. Which is NOT a clustering algorithm?**
+A) DBSCAN
+B) K-means
+C) Naive Bayes ✅
+D) Hierarchical
+
+**8. Silhouette score measures:**
+A) Distance
+B) Purity of clusters ✅
+C) Variance
+D) Bias
+
+**9. Z-score normalization converts data to:**
+A) Range 0–1
+B) Mean 0, Std 1 ✅
+C) -1 to 1
+D) Binary
+
+**10. Which is robust to outliers?**
+A) Mean
+B) Median ✅
+C) Variance
+D) Standard deviation
+
+**11. Missing data best handled by:**
+A) Deleting
+B) Mean filling
+C) Model-based imputation ✅
+D) Random drop
+
+**12. Feature selection differs from extraction because it:**
+A) Creates new features
+B) Removes features ✅
+C) Adds noise
+D) Increases dimension
+
+**13. Which algorithm handles large-scale data efficiently?**
+A) DBSCAN
+B) KNN
+C) Mini-batch K-means ✅
+D) PCA
+
+**14. Which graph is used to find frequent patterns?**
+A) Tree
+B) Bayes network
+C) FP-tree ✅
+D) Hash table
+
+**15. In market-basket analysis, lift > 1 indicates:**
+A) Negative correlation
+B) Independence
+C) Positive correlation ✅
+D) Randomness
+
+**16. Which algorithm handles categorical data best?**
+A) Linear regression
+B) Decision Tree ✅
+C) PCA
+D) K-Means
+
+**17. Data leakage leads to:**
+A) High accuracy
+B) Wrong model ✅
+C) Less training
+D) Over sampling
+
+**18. Chi-square test is used for:**
+A) Regression
+B) Classification
+C) Feature selection ✅
+D) Clustering
+
+**19. Which method identifies anomalies best?**
+A) KNN
+B) Isolation Forest ✅
+C) Linear regression
+D) PCA
+
+**20. Data warehouse schema includes:**
+A) Star and Snowflake ✅
+B) Ring
+C) Tree
+D) Distributed
+
+**21. OLAP is for:**
+A) Transactions
+B) Analytical processing ✅
+C) Storage
+D) Mining
+
+**22. OLTP focuses on:**
+A) Analysis
+B) Large queries
+C) Transaction processing ✅
+D) Visualization
+
+**23. Which is semi-structured data?**
+A) Relational tables
+B) XML/JSON ✅
+C) Image
+D) Video
+
+**24. Time series modeling includes:**
+A) ARIMA ✅
+B) Apriori
+C) CNN
+D) DBSCAN
+
+**25. A data lake stores:**
+A) Structured only
+B) Unstructured only
+C) All data types ✅
+D) Cleaned data
+
+---
+
+# 🔷 PART – 2 : MACHINE LEARNING & DEEP LEARNING (Q26–Q60)
+
+**26. L1 regularization is known as:**
+A) Ridge
+B) Lasso ✅
+C) Elastic
+D) Dropout
+
+**27. L2 regularization helps in:**
+A) Feature elimination
+B) Multicollinearity handling ✅
+C) Noise creation
+D) Complexity increase
+
+**28. The vanishing gradient problem occurs in:**
+A) CNN
+B) RNN ✅
+C) KNN
+D) PCA
+
+**29. Softmax function is used in:**
+A) Regression
+B) Multi-class output ✅
+C) Clustering
+D) Dimensionality
+
+**30. Cross entropy is used as:**
+A) Distance
+B) Loss function ✅
+C) Accuracy
+D) Bias
+
+**31. Backpropagation uses:**
+A) Forward pass
+B) Error gradient ✅
+C) Random update
+D) Sorting
+
+**32. Which layer extracts spatial features?**
+A) Fully connected
+B) Pooling
+C) Convolution ✅
+D) Softmax
+
+**33. Transfer learning is:**
+A) Training from scratch
+B) Reusing pre-trained model ✅
+C) Removing data
+D) Random learning
+
+**34. Transformer is based on:**
+A) Evolution
+B) Attention mechanism ✅
+C) Backtracking
+D) Depth-first
+
+**35. BERT is used in:**
+A) Image data
+B) NLP ✅
+C) Graph data
+D) Speech only
+
+**36. Autoencoder is used for:**
+A) Compression ✅
+B) Clustering
+C) Classification
+D) Regression
+
+**37. Dropout prevents:**
+A) Underfitting
+B) Overfitting ✅
+C) Noise
+D) Normalization
+
+**38. ROC curve represents:**
+A) TP vs FP ✅
+B) Accuracy vs loss
+C) Recall vs F1
+D) Precision only
+
+**39. A high bias model is:**
+A) Overfit
+B) Underfit ✅
+C) Accurate
+D) Robust
+
+**40. XGBoost is:**
+A) Neural network
+B) Boosting algorithm ✅
+C) Regression only
+D) Clustering
+
+**41. Ensemble learning improves:**
+A) Bias only
+B) Variance only
+C) Generalization ✅
+D) Noise
+
+**42. Random Forest reduces:**
+A) Bias
+B) Variance ✅
+C) Data
+D) Features
+
+**43. SVM separates using:**
+A) Mean line
+B) Hyperplane ✅
+C) Random border
+D) Curve
+
+**44. Kernel trick is used for:**
+A) Linearization
+B) Non-linear separation ✅
+C) Overfitting
+D) Accuracy
+
+**45. Which is used in image segmentation?**
+A) RNN
+B) U-Net ✅
+C) KNN
+D) SVM
+
+**46. GAN consists of:**
+A) 1 network
+B) 2 competing networks ✅
+C) 3 networks
+D) 4 layers
+
+**47. Mode collapse occurs in:**
+A) CNN
+B) GAN ✅
+C) SVM
+D) RNN
+
+**48. Adam optimizer is based on:**
+A) Momentum + RMSprop ✅
+B) Gradient only
+C) Random
+D) Gaussian
+
+**49. Batch normalization occurs:**
+A) Before activation ✅
+B) After output
+C) Before input
+D) After classification
+
+**50. KNN complexity is:**
+A) O(1)
+B) O(n) ✅
+C) O(log n)
+D) O(n²)
+
+**51. Which is used in speech recognition?**
+A) CNN
+B) RNN + LSTM ✅
+C) KNN
+D) PCA
+
+**52. LSTM solves:**
+A) Overfitting
+B) Long-term dependencies ✅
+C) Underfitting
+D) Clustering
+
+**53. Attention mechanism allows:**
+A) Focus on relevant data ✅
+B) Store memory
+C) Classification
+D) Linear mapping
+
+**54. Reinforcement learning uses:**
+A) Labels
+B) Rewards & objectives ✅
+C) Distance
+D) Training sets
+
+**55. Markov Decision Process depends on:**
+A) Present only ✅
+B) Past only
+C) Future only
+D) All states
+
+**56. Exploration vs Exploitation is in:**
+A) Supervised
+B) RL ✅
+C) Unsupervised
+D) Regression
+
+**57. Policy gradient models are used in:**
+A) Classification
+B) Reinforcement ✅
+C) Clustering
+D) Analysis
+
+**58. Deep Q Network is used by:**
+A) Google translate
+B) Game playing AI ✅
+C) Database
+D) Search engine
+
+**59. One-hot encoding converts:**
+A) Numbers
+B) Categories ✅
+C) Images
+D) Documents
+
+**60. Embedding layers represent:**
+A) Images
+B) Dense vectors ✅
+C) Missing values
+D) Noise
+
+---
+
+# 🔷 PART – 3 : CYBER SECURITY (Q61–Q85)
+
+**61. AES is:**
+A) Hash
+B) Symmetric encryption ✅
+C) Asymmetric encryption
+D) Signature
+
+**62. RSA uses:**
+A) One key
+B) Two keys ✅
+C) Three keys
+D) No key
+
+**63. Hashing ensures:**
+A) Confidentiality
+B) Integrity ✅
+C) Availability
+D) Authentication
+
+**64. SHA-256 is used in:**
+A) Encryption
+B) Hashing ✅
+C) Signing
+D) Key exchange
+
+**65. Public key is shared for:**
+A) Encryption ✅
+B) Decryption
+C) Storage
+D) Hashing
+
+**66. Man in the Middle attack affects:**
+A) Availability
+B) Confidentiality ✅
+C) Power
+D) Speed
+
+**67. Zero-day vulnerability means:**
+A) Known risk
+B) Unknown exploit ✅
+C) Fixed bug
+D) Normal issue
+
+**68. Dark web is accessed by:**
+A) Google
+B) TOR ✅
+C) Bing
+D) Yahoo
+
+**69. IDS stands for:**
+A) Internet Detection System
+B) Intrusion Detection System ✅
+C) Internal Data Security
+D) Integrated Defensive Setup
+
+**70. IDS vs IPS: IPS is:**
+A) Monitor only
+B) Prevent attacker ✅
+C) Analyze data
+D) Record logs
+
+**71. DDoS attack targets:**
+A) Database
+B) Server availability ✅
+C) Private key
+D) NAT
+
+**72. Social engineering exploits:**
+A) Machines
+B) Human weakness ✅
+C) Switches
+D) Routers
+
+**73. Malware that replicates is:**
+A) Trojan
+B) Virus ✅
+C) Adware
+D) Spyware
+
+**74. Ransomware does:**
+A) Spies
+B) Encrypt files ✅
+C) Deletes
+D) Copy
+
+**75. SQL Injection is:**
+A) Network attack
+B) Application layer ✅
+C) Physical attack
+D) Encryption attack
+
+**76. XSS attack injects:**
+A) SQL
+B) Script ✅
+C) Virus
+D) CSS
+
+**77. VPN provides:**
+A) Speed
+B) Secure tunnel ✅
+C) Virus
+D) Malware
+
+**78. Penetration testing is:**
+A) Illegal hacking
+B) Authorized testing ✅
+C) Damage
+D) Theft
+
+**79. CIA Triad stands for:**
+A) Control, Inspect, Access
+B) Confidentiality, Integrity, Availability ✅
+C) Cyber, Internet, Attack
+D) Code, Input, Access
+
+**80. Biometric authentication uses:**
+A) Token
+B) Biological traits ✅
+C) Code
+D) File
+
+**81. Rootkit hides:**
+A) System identity
+B) Malicious processes ✅
+C) Antivirus
+D) Data
+
+**82. Honeypot is:**
+A) Protection
+B) Trap for attackers ✅
+C) Database
+D) Virus
+
+**83. Digital signature provides:**
+A) Speed
+B) Authentication & Integrity ✅
+C) Availability
+D) Privacy
+
+**84. Brute force attack tries:**
+A) Random keys ✅
+B) Network scan
+C) Sniffing
+D) DoS
+
+**85. Ethical Hacker certification:**
+A) CEH ✅
+B) SQL
+C) AI
+D) VR
+
+---
+
+# 🔷 PART – 4 : QUANTUM COMPUTING (Q86–Q100)
+
+**86. Qubit is different because it can be:**
+A) 0 or 1 only
+B) 0 and 1 simultaneously ✅
+C) Only 1
+D) Only 0
+
+**87. Quantum power comes from:**
+A) Transistors
+B) Superposition & Entanglement ✅
+C) RAM
+D) CPU
+
+**88. Quantum logic gate example:**
+A) AND
+B) NOT
+C) Hadamard ✅
+D) XOR
+
+**89. Quantum algorithm for search:**
+A) Shor's
+B) Grover's ✅
+C) AES
+D) RSA
+
+**90. Shor’s algorithm is for breaking:**
+A) AES
+B) RSA ✅
+C) ECC
+D) Hash
+
+**91. Decoherence causes:**
+A) Faster process
+B) Loss of quantum state ✅
+C) More power
+D) Accuracy
+
+**92. Quantum supremacy refers to:**
+A) AI dominance
+B) QC solving impossible tasks ✅
+C) Bigger memory
+D) Faster internet
+
+**93. IBM Q is:**
+A) Classical system
+B) Quantum computer ✅
+C) AI brain
+D) Cloud tool
+
+**94. Quantum gates operate on:**
+A) Bits
+B) Qubits ✅
+C) Bytes
+D) Registers
+
+**95. Bloch sphere represents:**
+A) CPU state
+B) Qubit state ✅
+C) Signal
+D) Vector
+
+**96. Measurement in QC collapses:**
+A) Probability ✅
+B) Circuit
+C) Model
+D) Output
+
+**97. Quantum entanglement makes qubits:**
+A) Independent
+B) Interconnected ✅
+C) Static
+D) Random
+
+**98. Classical computer uses:**
+A) Superposition
+B) Logic gates ✅
+C) Qubits
+D) Entanglement
+
+**99. Quantum computing is useful in:**
+A) Cryptography ✅
+B) Word typing
+C) Gaming only
+D) Web browsing
+
+**100. Quantum annealing is used for:**
+A) Sorting
+B) Optimization ✅
+C) Storage
+D) Printing
+

@@ -1,0 +1,39 @@
+Microsoft store App
+Ethical Hacking Resources and Tools
+https://academy.tcm-sec.com/p/the-all-access-pass
+https://youtu.be/oTD8cYluUgk
+https://youtu.be/fNzpcB7ODxQ
+Kali Linux
+username: Dream45
+Password: qwdf@pokj
+$ lsb_release -a
+$ uname -a
+$ cat /etc/os-release
+$ sudo ping (IP)
+  ctrl C
+$ sudo apt update
+$ sudo apt install nmap
+$ nmap
+$ sudo apt install xfce4
+$ sudo apt install xrdp
+$ sudo /etc/init.d/xrdp start
+
+
+sudo apt update
+sudo apt install -y kali-desktop-xfce
+sudo update-alternatives --config x-session-manager
+
+VcXsrv
+https://www.kali.org/
+Hacker Certifications:PNPT, OSCP, OSWP, eCPTX,eWPT,C|EH, Pentest+
+https://tcm-sec.com
+https://academy.tcm-sec.com
+
+
+
+
+
+
+
+
+Windows power shell : wsl -l -v
